@@ -1,0 +1,33 @@
+<!-- 1.Write a program using HTML and CSS, creating a horizontally scrollable container
+that will snap on elements when scrolling. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontally scrollable container</title>
+    <style>
+        .wrapper{
+            overflow-x: scroll;
+            overflow-y: hidden;
+            white-space: nowrap;
+            
+            .card{
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="card"><h2>Card</h2></div>
+        <div class="card"><h2>Card</h2></div>
+        <div class="card"><h2>Card</h2></div>
+        <div class="card"><h2>Card</h2></div>
+        <div class="card"><h2>Card</h2></div>
+        <div class="card"><h2>Card</h2></div>
+        <div class="card"><h2>Card</h2></div>
+    </div>
+</body>
+</html>
